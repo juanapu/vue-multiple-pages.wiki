@@ -1,5 +1,6 @@
 # tips
 - js
+
 modify publicPath : '../'
   
  ```p
