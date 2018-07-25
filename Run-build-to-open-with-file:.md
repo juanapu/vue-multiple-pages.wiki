@@ -2,7 +2,7 @@
 - js
 modify publicPath : '../'
   
-  ```p
+ ```p
  const config = {
   entry: entries,
   output: {
